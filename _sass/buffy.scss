@@ -99,7 +99,7 @@ img[class="headshot"] {
 
 .syncopate-regular {
   font-family: "Syncopate", sans-serif;
-  font-weight: 400;
+  font-weight: 100;
   font-style: normal;
 }
 
@@ -168,12 +168,13 @@ a:hover {
 h1 {
     font-size: 4em;
     font-family:"Chivo";
+    text-shadow: 2px 2px #434b4c;
     color: #f6e307 ;
 }
 h2 {
     font-size: 1.5em;
     font-family:"Syncopate";
-    color: #2c3233 ;
+    color: #434b4c ;
 }
 p {
     font-size: 1em;
