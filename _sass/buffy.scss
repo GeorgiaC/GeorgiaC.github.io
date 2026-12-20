@@ -97,8 +97,21 @@ img[class="headshot"] {
   font-style: normal;
 }
 
+.syncopate-regular {
+  font-family: "Syncopate", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.suez-one-regular {
+  font-family: "Suez One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 .text {
     color: #f6e307;
+    font-family: "Suez One";
     font-size: 30px;
     position: relative;
     top: 50%;
@@ -111,6 +124,7 @@ img[class="headshot"] {
 
 .text_small {
     color: black;
+    font-family: "Syncopate";
     font-size: 20px;
     position: relative;
     top: 50%;
@@ -152,17 +166,18 @@ a:hover {
     text-decoration: underline;
 }
 h1 {
-    font-size: 2em;
-    font-family:'Helvetica', 'Arial', 'Sans-Serif';
-    color: #434b4c ;
+    font-size: 4em;
+    font-family:"Chivo";
+    color: #f6e307 ;
 }
 h2 {
     font-size: 1.5em;
-    font-family:'Helvetica', 'Arial', 'Sans-Serif';
+    font-family:"Syncopate";
     color: #2c3233 ;
 }
 p {
     font-size: 1em;
+    font-family: "Suez One";
     line-height: 1.2em;
     color: #434b4c ;
 }

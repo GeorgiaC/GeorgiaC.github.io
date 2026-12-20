@@ -3,7 +3,7 @@ permalink: /buffy_official/
 layout: buffy
 title: Buffy Official
 ---
-# Buffy 
+# BUFFY
 
 ## by J.G. Jacked
 
