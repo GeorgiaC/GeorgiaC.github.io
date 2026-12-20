@@ -87,6 +87,16 @@ img[class="headshot"] {
     opacity: .2;
 }
 
+// <weight>: Use a value from 100 to 900
+// <uniquifier>: Use a unique and descriptive class name
+
+.chivo-black {
+  font-family: "Chivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+
 .text {
     color: #f6e307;
     font-size: 30px;
