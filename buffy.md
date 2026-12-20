@@ -1,9 +1,9 @@
 ---
 permalink: /buffy_official/
 layout: default
-title: 
+title: Buffy O
 ---
-# Work and Research
+# B Official
 
 <div class="row">
   {% for project in site.work_research %}
