@@ -1,0 +1,165 @@
+.current {
+  color: rgb(219, 67, 93);
+}
+
+img[class="headshot"] {
+    float:left;
+    border-radius: 15px;
+    width:30%;
+    margin-right:100px;
+}
+
+.listimg {
+    opacity: 1;
+    display: block;
+    transition: .5s ease;
+    backface-visibility: hidden;
+    float: left;
+    border-radius: 15px;
+    width:30%;
+    padding: 5px;
+}
+
+.container {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+  
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
+
+/* Create three equal columns that sits next to each other */
+.column {
+    position: relative;
+    flex: 33%;
+    max-width: 32%;
+    padding: 0 4px;
+}
+
+.column img {
+    margin-top: 8px;
+    vertical-align: middle;
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 800px) {
+    .column {
+        flex: 50%;
+        max-width: 50%;
+    }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+    .column {
+     flex: 100%;
+        max-width: 100%;
+    }
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: .5s ease;
+}
+
+.column:hover .overlay {
+    opacity: 1;
+}
+
+.column:hover .listimg {
+    opacity: .75;
+}
+
+.column:hover .sublistimg {
+    opacity: .2;
+}
+
+.text {
+    color: white;
+    font-size: 30px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.text_small {
+    color: black;
+    font-size: 20px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 5px;
+}
+
+body {
+    margin: 60px auto;
+    width: 70%;
+    background-color: #ffffff;
+}
+nav {
+    font-size: 1em;
+    font-family:'Helvetica', 'Arial', 'Sans-Serif';
+    color: #434b4c ;
+    margin: 0px;
+}
+nav ul, footer ul {
+    display: inline;
+    padding: 10px;
+    list-style: none;
+    justify-content: space-between;
+}
+nav ul li, footer ul li {
+    margin-right: 20px;
+    padding: 20px;
+    justify-content: space-between;
+}
+a {
+    text-decoration: none;
+    color: rgb(152, 67, 81);
+}
+a:hover {
+    text-decoration: underline;
+}
+h1 {
+    font-size: 2em;
+    font-family:'Helvetica', 'Arial', 'Sans-Serif';
+    color: #434b4c ;
+}
+h2 {
+    font-size: 1.5em;
+    font-family:'Helvetica', 'Arial', 'Sans-Serif';
+    color: #2c3233 ;
+}
+p {
+    font-size: 1em;
+    line-height: 1.2em;
+    color: #434b4c ;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 20px;
+    border-top: .2px solid #000000 ;
+    font-size: .95em;
+}
