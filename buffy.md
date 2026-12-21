@@ -5,9 +5,10 @@ title: Buffy Official
 ---
 # BUFFY
 
-<h2 class= "Chivo">
-    <span class= "Suez One"> made by </span> J.G. Jacked
+<h2 class= "syncopate-regular">
+    <span class= "suez-one-regular"> made by </span> J.G. Jacked
 </h2>
+
 <div class="embed-container">
   <iframe
       src="https://www.youtube.com/embed/HOGlzopOOr0?si=apje-gjiB-6dd1nJ"
