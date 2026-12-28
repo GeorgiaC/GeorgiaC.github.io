@@ -11,7 +11,7 @@ title: Buffy Official
 
 <button class="button" href="www.google.com" >BUY NOW</button>
 <button class="button" href="www.google.com" >Men's Styles</button>
-<button class="button" href="www.google.com" >BUFF X REDLOBSTER</button>
+<button class="button" href="https://www.redlobster.com/" >BUFFY X REDLOBSTER</button>
 
 <div class="embed-container">
   <iframe
