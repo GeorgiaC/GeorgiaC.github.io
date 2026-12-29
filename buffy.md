@@ -15,7 +15,7 @@ title: Buffy Official
 
 <script>
     document.getElementById("buynow").onclick = function () {
-        window.location.href = "https://www.youtube.com/watch?v=VxDozuzfVuY";
+        window.location.href = "https://www.ebay.com/itm/860048697154?_skw=mussle+suit&itmmeta=01MB100WF9NANRZ3KVS5ESF9NF&hash=itemc83ee5a742:g:HYcAAeSw6qZq0XNB&itmprp=enc%3AAQAMAAAA8FpmzqGbLYSBtmhIkb%2BB7QHanqYdld3sQfifTURXopgLYSynHaWfhyPHQJiaCRFlpdWAZ%2Bi4UHdSPB1mbHLCuGl4qxzzLT%2FDl9fAReJKiAHWNb0Gt7ekIN%2FfBbHKRh0utx6lIJdMmu5ZgQQ5QH4omTNGwGLx4q8cMTo0HYUtXs8V%2Byh13JPCaHkbiPkNRtw%2Fv8Y4svqMxXiSHf54IDLfPmsTJVgPQllGteo7prUd13wB5slVFcIqdFT%2B8ttio4fgtTFWuxmk6E8SKVyCqNuw%2BTwbg0CwcMrt9UwWMuy2V4Jjmh%2BN15gC5pPbkuPp8twktA%3D%3D%7Ctkp%3ABk9SR_TIg6DYaA";
     };
 
     document.getElementById("men").onclick = function () {
