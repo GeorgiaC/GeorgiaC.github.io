@@ -9,7 +9,7 @@ title: Buffy Official
     <span class= "suez-one-regular"> made by </span> J.G. Jacked
 </h2>
 
-<button class="button" href="www.google.com" >BUY NOW</button>
+<button class="button" onclick="window.location.href=='www.google.com'" >BUY NOW</button>
 <button class="button" href="https://www.youtube.com/watch?v=VxDozuzfVuY" >Men's Styles</button>
 <button class="button" href="https://www.redlobster.com/" >BUFFY X REDLOBSTER</button>
 
