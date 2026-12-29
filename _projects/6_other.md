@@ -28,7 +28,8 @@ sound: pow!
         </div>
     </div>
 </div>
- <div class="column">
+<div class="row">
+    <div class="column">
         <img src="../assets/images/projects/Other/pghstamps.jpg" class="sublistimg">
         <div class="overlay">
             <div class="text_small">Hand-drawn stamps of my favorite Pittsburgh disaters</div>
