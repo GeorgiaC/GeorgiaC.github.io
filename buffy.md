@@ -12,7 +12,12 @@ title: Buffy Official
 <button class="button" onclick="window.location.href=='https\:\/\/www.youtube.com/watch?v=VxDozuzfVuY'" >BUY NOW</button>
 <a href="https://www.youtube.com/watch?v=VxDozuzfVuY" class="button">
       MEN'S STYLES</a>
-<button class="button" href="https://www.redlobster.com/" >BUFFY X REDLOBSTER</button>
+<button id="test" class="button" href="https://www.redlobster.com/" >BUFFY X REDLOBSTER</button>
+<script>
+    document.getElementById("test").onclick = function () {
+        window.location.href = "https://www.redlobster.com/";
+    };
+</script>
 
 <div class="embed-container">
   <iframe
