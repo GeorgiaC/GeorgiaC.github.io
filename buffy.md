@@ -9,12 +9,12 @@ title: Buffy Official
     <span class= "suez-one-regular"> made by </span> J.G. Jacked
 </h2>
 
-<button class="button" onclick="window.location.href=='https\:\/\/www.youtube.com/watch?v=VxDozuzfVuY'" >BUY NOW</button>
+<button id="bigbutts" class="button" href=="https://www.youtube.com/watch?v=VxDozuzfVuY" >BUY NOW</button>
 <a href="https://www.youtube.com/watch?v=VxDozuzfVuY" class="button">
       MEN'S STYLES</a>
-<button id="test" class="button" href="https://www.redlobster.com/" >BUFFY X REDLOBSTER</button>
+<button id="bigbutts" class="button" href="https://www.redlobster.com/" >BUFFY X REDLOBSTER</button>
 <script>
-    document.getElementById("test").onclick = function () {
+    document.getElementById("bigbutts").onclick = function () {
         window.location.href = "https://www.redlobster.com/";
     };
 </script>
